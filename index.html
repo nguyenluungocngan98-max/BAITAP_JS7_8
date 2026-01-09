@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Nhập mảng số nguyên vào đây:</h2>
+    <input type="number" id="arrInt" placeholder="Nhập số">
+    <button onclick="getArrNumber()"> Thêm số vào mảng</button>
+    <div id="showArr"></div>
+    <h3>Chức năng : </h3>
+    <button onclick="sumPositive()">Tổng các số dương trong mảng</button>
+    <button onclick="countPositive()">Đếm có bao nhiêu số dương trong mảng</button>
+    <button onclick="findMinValue()">Tìm số nhỏ nhất trong mảng</button>
+    <button onclick="minPositive()">Tìm số dương nhỏ nhất trong mảng</button>
+    <button onclick="lastEven()">Tìm số chẵn cuối cùng trong mảng</button>
+
+    <h3>Nhập vào 2 vị trí muốn đổi chỗ giá trị</h3>
+    <input type="number" placeholder="Vị trí 1" id="pos1">
+    <input type="number" placeholder="Vị trí 2" id="pos2">
+    <button onclick="swap()">Đổi chỗ</button>
+
+    <button onclick="sortArray()">Sắp xếp mảng theo thứ tự tăng dần</button>
+    <button onclick="fistPrime()">Tìm số nguyên tố đầu tiên trong mảng</button>
+
+    <h3>Mảng số thực</h3>
+    <input type="number" placeholder="nhập các số thực vào đây" id="arrFloat">
+    <button onclick="">Tổng số nguyên của Mảng</button>
+    <button onclick="comparePosNeg()">So sánh số dương và số âm</button>
+
+    <div id="showResult">Kết quả hiển thị ở đây: </div>
+
+    <!-- script -->
+    <script src="./main.js"></script>
+</body>
+
+</html>
